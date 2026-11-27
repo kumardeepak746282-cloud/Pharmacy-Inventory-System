@@ -66,4 +66,11 @@ Sample medicines.csv:
 
 ID,Name,Quantity,Price
 M1,Paracetamol 500mg,46,2.50
-M2,Amoxicillin 250mg,8,5.00
+M2,Amoxicillin 250mg,8,5.
+
+Entry validation accepts common Indian registration formats.
+
+Project Mentor
+Mentored by: Mr. Satyaprakash Sethy
+GitHub: @SATYAPRAKASHSETHY
+*Role:* Python Mentor / Technical Guide
